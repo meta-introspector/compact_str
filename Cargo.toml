@@ -1,4 +1,4 @@
-[workspace]
+#[workspace]
 members = [
     "bench",
     "examples/bytes",

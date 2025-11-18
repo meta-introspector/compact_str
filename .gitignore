@@ -12,3 +12,4 @@ hfuzz_target/**
 
 # VSCode
 .vscode/**
+process-repo.log
