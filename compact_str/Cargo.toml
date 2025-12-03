@@ -33,21 +33,21 @@ sqlx-sqlite = ["sqlx", "sqlx/sqlite"]
 zeroize = ["dep:zeroize"]
 
 [dependencies]
-arbitrary = { version = "1", optional = true, default-features = false }
+arbitrary = { version = "1", optional = true }
 borsh = { version = "1", optional = true }
 bytes = { version = "1", optional = true }
 defmt = { version = "1", optional = true }
-diesel = { version = "2", optional = true, default-features = false }
-markup = { version = "0.15", optional = true, default-features = false }
-proptest = { version = "1", optional = true, default-features = false, features = ["std"] }
-quickcheck = { version = "1", optional = true, default-features = false }
-rkyv = { version = "0.8", optional = true, default-features = false }
-serde = { version = "1", optional = true, default-features = false, features = ["derive", "alloc"] }
+diesel = { version = "2", optional = true }
+markup = { version = "0.15", optional = true }
+proptest = { version = "1", optional = true, features = ["std"] }
+quickcheck = { version = "1", optional = true }
+rkyv = { version = "0.8", optional = true }
+serde = { version = "1", optional = true, features = ["derive", "alloc"] }
 smallvec = { version = "1", optional = true, features = ["union"] }
-sqlx = { version = "0.8", optional = true, default-features = false }
-zeroize = { version = "1", optional = true, default-features = false }
+sqlx = { version = "0.8", optional = true }
+zeroize = { version = "1", optional = true }
 
-castaway = { version = "0.2.3", default-features = false, features = ["alloc"] }
+castaway = { version = "0.2.3", features = ["alloc"] }
 cfg-if = "1"
 itoa = "1"
 rustversion = "1"
@@ -56,8 +56,8 @@ static_assertions = "1"
 
 [dev-dependencies]
 cfg-if = "1"
-proptest = { version = "1", default-features = false, features = ["std"] }
-quickcheck = { version = "1", default-features = false }
+proptest = { version = "1", features = ["std"] }
+quickcheck = { version = "1" }
 quickcheck_macros = "1"
 rayon = "1"
 rkyv = { version = "0.8.8" }
